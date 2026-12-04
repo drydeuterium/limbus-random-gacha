@@ -2,10 +2,28 @@ window.LCB_PERSONA_DATA = {
   "meta": {
     "sourceUrl": "https://wikiwiki.jp/lcbwiki/%E4%BA%BA%E6%A0%BC",
     "templateUrl": "https://wikiwiki.jp/lcbwiki/%3ATemplate/%E4%BA%BA%E6%A0%BC",
-    "fetchedAt": "2026-11-26",
-    "count": 195
+    "fetchedAt": "2026-12-04",
+    "count": 197
   },
   "personas": [
+    {
+      "id": "1217",
+      "name": "オートクチュール:: ル・ルージュ B2F糸玉の巣",
+      "sinner": "グレゴール",
+      "season": "8",
+      "seasonLabel": "Season 8",
+      "rarity": 3,
+      "detailUrl": "https://wikiwiki.jp/lcbwiki/%E4%BA%BA%E6%A0%BC/%E3%82%B0%E3%83%AC%E3%82%B4%E3%83%BC%E3%83%AB/%E3%82%AA%E3%83%BC%E3%83%88%E3%82%AF%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AB/%E3%83%AB%E3%83%BB%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%A5B2F%E7%B3%B8%E7%8E%89%E3%81%AE%E5%B7%A3"
+    },
+    {
+      "id": "0117",
+      "name": "オートクチュール:: ル・ノワール B3F乾燥場",
+      "sinner": "イサン",
+      "season": "8",
+      "seasonLabel": "Season 8",
+      "rarity": 3,
+      "detailUrl": "https://wikiwiki.jp/lcbwiki/%E4%BA%BA%E6%A0%BC/%E3%82%A4%E3%82%B5%E3%83%B3/%E3%82%AA%E3%83%BC%E3%83%88%E3%82%AF%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AB/%E3%83%AB%E3%83%BB%E3%83%8E%E3%83%AF%E3%83%BC%E3%83%ABB3F%E4%B9%BE%E7%87%A5%E5%A0%B4"
+    },
     {
       "id": "1116",
       "name": "楔事務所代表",
@@ -404,12 +422,12 @@ window.LCB_PERSONA_DATA = {
     },
     {
       "id": "0303",
-      "name": "南部シ協会5課",
+      "name": "南部シ協会5課部長",
       "sinner": "ドンキホーテ",
       "season": "0",
       "seasonLabel": "恒常",
       "rarity": 2,
-      "detailUrl": "https://wikiwiki.jp/lcbwiki/%E4%BA%BA%E6%A0%BC/%E3%83%89%E3%83%B3%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86/%E5%8D%97%E9%83%A8%E3%82%B7%E5%8D%94%E4%BC%9A5%E8%AA%B2"
+      "detailUrl": "https://wikiwiki.jp/lcbwiki/%E4%BA%BA%E6%A0%BC/%E3%83%89%E3%83%B3%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86/%E5%8D%97%E9%83%A8%E3%82%B7%E5%8D%94%E4%BC%9A5%E8%AA%B2%E9%83%A8%E9%95%B7"
     },
     {
       "id": "0304",
