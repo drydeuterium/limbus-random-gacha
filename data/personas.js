@@ -2,10 +2,28 @@ window.LCB_PERSONA_DATA = {
   "meta": {
     "sourceUrl": "https://wikiwiki.jp/lcbwiki/%E4%BA%BA%E6%A0%BC",
     "templateUrl": "https://wikiwiki.jp/lcbwiki/%3ATemplate/%E4%BA%BA%E6%A0%BC",
-    "fetchedAt": "2026-12-11",
-    "count": 197
+    "fetchedAt": "2026-12-17",
+    "count": 199
   },
   "personas": [
+    {
+      "id": "1018",
+      "name": "酔手夜客",
+      "sinner": "シンクレア",
+      "season": "8",
+      "seasonLabel": "Season 8",
+      "rarity": 3,
+      "detailUrl": "https://wikiwiki.jp/lcbwiki/%E4%BA%BA%E6%A0%BC/%E3%82%B7%E3%83%B3%E3%82%AF%E3%83%AC%E3%82%A2/%E9%85%94%E6%89%8B%E5%A4%9C%E5%AE%A2"
+    },
+    {
+      "id": "0516",
+      "name": "黒獣-巳 筆頭",
+      "sinner": "ムルソー",
+      "season": "8",
+      "seasonLabel": "Season 8",
+      "rarity": 3,
+      "detailUrl": "https://wikiwiki.jp/lcbwiki/%E4%BA%BA%E6%A0%BC/%E3%83%A0%E3%83%AB%E3%82%BD%E3%83%BC/%E9%BB%92%E7%8D%A3-%E5%B7%B3%E7%AD%86%E9%A0%AD"
+    },
     {
       "id": "1217",
       "name": "オートクチュール:: ル・ルージュ B2F糸玉の巣",
